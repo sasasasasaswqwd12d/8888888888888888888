@@ -70,7 +70,7 @@ async def recruitment(interaction: discord.Interaction, channel_id: str):
         ),
         color=discord.Color.dark_red()
     )
-    embed.set_thumbnail(url="https://i.imgur.com/4LqKkFh.png")  # можно заменить на свой логотип
+    embed.set_thumbnail(url="https://i.imgur.com/5fLxLdb.png")  # можно заменить на свой логотип
 
     class ApplyButton(discord.ui.Button):
         def __init__(self):
